@@ -1,0 +1,10 @@
+# Ignore CLion workspace files
+.idea/
+
+# Ignore CMake build folders and binaries
+cmake-build-*/
+*.exe
+*.dll
+
+# Ignore Qt specific files
+CMakeLists.txt.user
